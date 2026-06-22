@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reusable UI Components Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar">
+        <div class="navbar-content container">
+            <a href="index.html" class="navbar-logo">🎨 UIKit</a>
+            
+            <ul class="navbar-menu">
+                <li class="navbar-item"><a href="#home" class="navbar-link active">Home</a></li>
+                <li class="navbar-item"><a href="#buttons" class="navbar-link">Buttons</a></li>
+                <li class="navbar-item"><a href="#cards" class="navbar-link">Cards</a></li>
+                <li class="navbar-item"><a href="#modal" class="navbar-link">Modal</a></li>
+                <li class="navbar-item"><a href="#about" class="navbar-link">About</a></li>
+                <li class="navbar-item"><a href="#contact" class="navbar-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </div>
+        
+        <div class="navbar-menu-mobile" id="mobileMenu">
+            <a href="#home" class="navbar-link">Home</a>
+            <a href="#buttons" class="navbar-link">Buttons</a>
+            <a href="#cards" class="navbar-link">Cards</a>
+            <a href="#modal" class="navbar-link">Modal</a>
+            <a href="#about" class="navbar-link">About</a>
+            <a href="#contact" class="navbar-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero fade-in">
+        <div class="container">
+            <h1>🚀 Reusable UI Components</h1>
+            <p style="font-size: 18px; color: #6B7280; margin-bottom: 24px;">
+                A modern, responsive component showcase built with HTML5 and CSS3. 
+                Perfect for your next project or portfolio.
+            </p>
+            <button class="btn btn-primary btn-lg">
+                Get Started
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== Buttons Section ===== -->
+    <section id="buttons" class="fade-in" style="background-color: #FFFFFF;">
+        <div class="container">
+            <h2>Button Components</h2>
+            <p>Explore our collection of modern, interactive buttons with various styles and states.</p>
+            
+            <div class="buttons-container">
+                <button class="btn btn-primary">Primary</button>
+                <button class="btn btn-secondary">Secondary</button>
+                <button class="btn btn-success">Success</button>
+                <button class="btn btn-danger">Danger</button>
+                <button class="btn btn-outline">Outline</button>
+                <button class="btn btn-gradient">Gradient</button>
+                <button class="btn btn-primary btn-sm">Small</button>
+                <button class="btn btn-primary btn-lg">Large</button>
+                <button class="btn btn-primary" disabled>Disabled</button>
+                <button class="btn btn-success">✓ Active</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Cards Section ===== -->
+    <section id="cards" class="fade-in">
+        <div class="container">
+            <h2>Product Cards</h2>
+            <p>Responsive product cards with image, rating, price, and call-to-action button.</p>
+            
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-image">🎧</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Premium Headphones</h3>
+                        <p class="card-description">High-quality audio with noise cancellation and long battery life.</p>
+                        <div class="card-price">
+                            <span class="original">$299</span>$199.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                            </div>
+                            <span class="card-rating-count">(128 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-image">⌚</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Smart Watch</h3>
+                        <p class="card-description">Track your fitness and stay connected throughout the day.</p>
+                        <div class="card-price">
+                            <span class="original">$149</span>$99.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star empty">★</span>
+                            </div>
+                            <span class="card-rating-count">(85 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-image">📱</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Smartphone</h3>
+                        <p class="card-description">Latest technology with stunning display and powerful processor.</p>
+                        <div class="card-price">
+                            <span class="original">$899</span>$699.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                            </div>
+                            <span class="card-rating-count">(256 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-image">💻</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Laptop</h3>
+                        <p class="card-description">Powerful performance for work and creative projects.</p>
+                        <div class="card-price">
+                            <span class="original">$1,299</span>$999.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                            </div>
+                            <span class="card-rating-count">(312 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card">
+                    <div class="card-image">📷</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Camera</h3>
+                        <p class="card-description">Professional-grade camera for stunning photography.</p>
+                        <div class="card-price">
+                            <span class="original">$1,499</span>$1,199.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                            </div>
+                            <span class="card-rating-count">(192 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card">
+                    <div class="card-image">🎮</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Gaming Console</h3>
+                        <p class="card-description">Next-generation gaming experience with incredible graphics.</p>
+                        <div class="card-price">
+                            <span class="original">$499</span>$399.99
+                        </div>
+                        <div class="card-rating">
+                            <div class="card-stars">
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star">★</span>
+                                <span class="card-star empty">★</span>
+                            </div>
+                            <span class="card-rating-count">(448 reviews)</span>
+                        </div>
+                        <button class="card-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Modal Section ===== -->
+    <section id="modal" class="fade-in" style="background-color: #FFFFFF;">
+        <div class="container">
+            <h2>Modal Component</h2>
+            <p>Click the button below to see our beautiful modal in action.</p>
+            
+            <button class="modal-trigger">
+                Open Modal
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="fade-in">
+        <div class="container">
+            <h2>About This Showcase</h2>
+            <p>
+                This UI Components Showcase demonstrates modern web development practices using pure HTML5 and CSS3.
+                All components are fully responsive and optimized for all devices. The showcase includes:
+            </p>
+            <ul style="margin-left: 20px; margin-bottom: 16px;">
+                <li>✅ Responsive Button Components</li>
+                <li>✅ Flexible Product Card Layouts</li>
+                <li>✅ Sticky Navigation Bar with Mobile Menu</li>
+                <li>✅ Reusable Modal Component</li>
+                <li>✅ CSS Variables for Easy Customization</li>
+                <li>✅ Smooth Animations and Transitions</li>
+                <li>✅ Accessible and Semantic HTML</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="fade-in" style="background-color: #FFFFFF;">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Have questions or want to use these components in your project?</p>
+            <div style="margin-top: 24px;">
+                <button class="btn btn-primary">Email Us</button>
+                <button class="btn btn-secondary" style="margin-left: 12px;">Follow on Twitter</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Modal ===== -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal" id="modal">
+        <div class="modal-header">
+            <h3 class="modal-title">Welcome to UIKit</h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <p>
+                🎨 Welcome to our modern UI Components Showcase! This project demonstrates best practices 
+                for building reusable, responsive components using HTML5 and CSS3.
+            </p>
+            <p>
+                All components featured here are production-ready and can be easily integrated into your projects. 
+                Feel free to customize the colors, spacing, and animations to match your brand.
+            </p>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn modal-btn-cancel">Cancel</button>
+            <button class="modal-btn modal-btn-confirm">Confirm</button>
+        </div>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer style="background-color: var(--text); color: var(--white); padding: var(--spacing-2xl) 0; text-align: center;">
+        <div class="container">
+            <p style="margin: 0; color: var(--white);">
+                 2024 UIKit Components Showcase. Built with ❤️ using HTML5 & CSS3.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

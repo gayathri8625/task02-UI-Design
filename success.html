@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success - UI Components</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <style>
+        .success-container {
+            max-width: 600px;
+            margin: 80px auto;
+            padding: 60px 40px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 100%);
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(15, 23, 42, 0.18);
+            text-align: center;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        
+        .success-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 1s ease-in-out;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .success-title {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 32px;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+        
+        .success-message {
+            color: var(--dark-accent);
+            font-size: 18px;
+            margin: 16px 0 32px 0;
+            line-height: 1.6;
+        }
+        
+        .success-details {
+            background: linear-gradient(135deg, rgba(221, 214, 254, 0.12) 0%, rgba(255, 251, 235, 0.12) 100%);
+            padding: 24px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 4px solid #FBBF24;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        
+        .detail-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            color: #1F2937;
+        }
+        
+        .detail-label {
+            font-weight: 600;
+            color: var(--text);
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .action-buttons a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body style="background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 45%, #C4B5FD 100%); min-height: 100vh; display: flex; align-items: center;">
+    <div class="success-container">
+        <div class="success-icon">✅</div>
+        <div class="success-title">Success!</div>
+        <p class="success-message">
+            Your action has been completed successfully. Thank you for using our UI Components Showcase!
+        </p>
+        
+        <div class="success-details">
+            <div class="detail-item">
+                <span class="detail-label">Status:</span>
+                <span style="color: var(--success); font-weight: 600;">✓ Completed</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Reference ID:</span>
+                <span>#UIKit-2024-</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Timestamp:</span>
+                <span id="timestamp"></span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Response Time:</span>
+                <span>< 1000ms</span>
+            </div>
+        </div>
+        
+        <div style="background: #E8F5E9; padding: 16px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #10B981;">
+            <p style="margin: 0; color: #1B5E20;">
+                🎉 Your request has been processed successfully!
+            </p>
+        </div>
+        
+        <div class="action-buttons">
+            <a href="index.html" class="btn btn-primary">← Back to Home</a>
+            <button class="btn btn-secondary" onclick="printReceipt()">🖨️ Print Receipt</button>
+        </div>
+    </div>
+    
+    <script>
+        // Display current timestamp
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+        
+        function printReceipt() {
+            alert('📄 Printing Receipt...\n\n✅ Receipt printed successfully!\n\nCheck your printer or PDF downloads.');
+        }
+        
+        // Auto-redirect after 10 seconds (optional)
+        // setTimeout(() => {
+        //     window.location.href = 'index.html';
+        // }, 10000);
+    </script>
+</body>
+</html>

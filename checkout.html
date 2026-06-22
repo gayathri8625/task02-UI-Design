@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - UI Components</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <style>
+        .checkout-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 40px;
+            background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(229,231,235,0.85) 100%);
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(15, 23, 42, 0.14);
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        
+        .checkout-header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid rgba(79, 70, 229, 0.12);
+            padding-bottom: 20px;
+        }
+        
+        .checkout-header h1 {
+            background: linear-gradient(135deg, #1D4ED8 0%, #C4B5FD 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0 0 10px 0;
+        }
+        
+        .success-icon {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        
+        .cart-summary {
+            background: linear-gradient(135deg, rgba(196, 181, 253, 0.12) 0%, rgba(255, 255, 255, 0.95) 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid rgba(79, 70, 229, 0.12);
+        }
+        
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+        
+        .total-price {
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            font-weight: 700;
+            padding: 20px 0;
+            border-top: 2px solid rgba(15, 23, 42, 0.08);
+            margin-top: 20px;
+            color: #1D4ED8;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+            margin-top: 30px;
+            justify-content: center;
+        }
+        
+        .action-buttons a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body style="background: linear-gradient(135deg, #FFFFFF 0%, #E0E7FF 35%, #0F172A 100%);">
+    <div class="checkout-container">
+        <div class="checkout-header">
+            <div class="success-icon">🛒</div>
+            <h1>Shopping Cart</h1>
+            <p style="color: #6B7280; margin: 0;">Review your items and proceed to checkout</p>
+        </div>
+        
+        <div class="cart-summary">
+            <h3 style="margin-top: 0; color: var(--primary);">Items in Cart:</h3>
+            <div id="cartItems">
+                <p style="text-align: center; color: #9CA3AF;">Loading cart items...</p>
+            </div>
+            <div class="total-price">
+                <span>Total:</span>
+                <span id="totalAmount">$0.00</span>
+            </div>
+        </div>
+        
+        <div style="background: linear-gradient(135deg, rgba(203, 213, 225, 0.25) 0%, rgba(221, 214, 254, 0.25) 100%); padding: 16px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #FBBF24;">
+            <p style="margin: 0; color: #111827;">
+                ✅ <strong>Items added successfully!</strong> Proceed to payment or continue shopping.
+            </p>
+        </div>
+        
+        <div class="action-buttons">
+            <a href="index.html" class="btn btn-secondary">← Continue Shopping</a>
+            <button class="btn btn-primary" onclick="proceedToPayment()">Proceed to Payment →</button>
+        </div>
+    </div>
+    
+    <script>
+        function displayCart() {
+            const cartItemsDiv = document.getElementById('cartItems');
+            const totalAmountSpan = document.getElementById('totalAmount');
+            
+            // Retrieve from localStorage (set by main script)
+            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            const totalPrice = parseFloat(localStorage.getItem('totalPrice')) || 0;
+            
+            if (cartItems.length === 0) {
+                cartItemsDiv.innerHTML = '<p style="text-align: center; color: #9CA3AF;">No items in cart</p>';
+                totalAmountSpan.textContent = '$0.00';
+                return;
+            }
+            
+            let html = '';
+            cartItems.forEach((item, index) => {
+                html += `
+                    <div class="cart-item">
+                        <span>${index + 1}. ${item.name}</span>
+                        <span style="font-weight: 600; color: #4F46E5;">$${item.price.toFixed(2)}</span>
+                    </div>
+                `;
+            });
+            
+            cartItemsDiv.innerHTML = html;
+            totalAmountSpan.textContent = `$${totalPrice.toFixed(2)}`;
+        }
+        
+        function proceedToPayment() {
+            alert('🎉 Proceeding to Payment Gateway...\n\nPayment System: Stripe, PayPal, Apple Pay\n\nThank you for shopping!');
+            window.location.href = 'success.html';
+        }
+        
+        window.addEventListener('load', displayCart);
+    </script>
+</body>
+</html>

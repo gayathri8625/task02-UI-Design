@@ -1,0 +1,231 @@
+/* =====================================================
+   Global Styles - CSS Variables & Base Styling
+   ===================================================== */
+
+:root {
+  /* Blue / White / Black / Golden / Lavender Palette */
+  --primary: #1D4ED8;
+  --secondary: #C4B5FD;
+  --success: #FBBF24;
+  --danger: #0F172A;
+  --warning: #F59E0B;
+  --background: #F8FAFF;
+  --text: #0F172A;
+  --white: #FFFFFF;
+  --light-gray: #E5E7EB;
+  --border-gray: #CBD5E1;
+  --dark-accent: #111827;
+  --lavender: #DDD6FE;
+  
+  /* Typography */
+  --font-family: 'Poppins', sans-serif;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.08);
+  --shadow-md: 0 6px 16px rgba(17, 24, 39, 0.12);
+  --shadow-lg: 0 12px 28px rgba(17, 24, 39, 0.18);
+  --shadow-xl: 0 24px 48px rgba(17, 24, 39, 0.22);
+  
+  /* Transitions */
+  --transition-base: all 0.3s ease;
+  --transition-fast: all 0.15s ease;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #1D4ED8 0%, #C4B5FD 100%);
+  --gradient-secondary: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);
+  --gradient-warm: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  --gradient-soft: linear-gradient(135deg, #FFFFFF 0%, #E0E7FF 100%);
+}
+
+/* ===== Base Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  color: var(--text);
+  background: linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 40%, #F8F9FC 100%);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===== Typography ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  margin-bottom: var(--spacing-md);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h1 {
+  font-size: var(--font-size-2xl);
+}
+
+h2 {
+  font-size: var(--font-size-xl);
+}
+
+h3 {
+  font-size: var(--font-size-lg);
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+}
+
+/* ===== Links ===== */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: var(--transition-base);
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+/* ===== Containers ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+/* ===== Sections ===== */
+section {
+  padding: var(--spacing-2xl) 0;
+  position: relative;
+}
+
+section:nth-child(even) {
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.08) 0%, rgba(255, 255, 255, 0.9) 100%);
+}
+
+section:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(196, 181, 253, 0.12) 0%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 45%, #C4B5FD 100%) !important;
+  color: var(--white);
+  text-align: center;
+  padding: var(--spacing-2xl) var(--spacing-md) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -35%;
+  right: -10%;
+  width: 420px;
+  height: 420px;
+  background: rgba(251, 191, 36, 0.18);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -25%;
+  left: -5%;
+  width: 260px;
+  height: 260px;
+  background: rgba(221, 214, 254, 0.25);
+  border-radius: 50%;
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  -webkit-text-fill-color: unset;
+  background: unset;
+  color: var(--white);
+  font-size: 48px;
+  margin-bottom: var(--spacing-lg);
+}
+
+.hero p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(30px); }
+}
+
+/* ===== Fade In Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* ===== Responsive Typography ===== */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+  
+  h2 {
+    font-size: 22px;
+  }
+  
+  h3 {
+    font-size: 18px;
+  }
+  
+  .hero h1 {
+    font-size: 32px;
+  }
+}

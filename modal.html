@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal - UI Components</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/modal.css">
+    <link rel="stylesheet" href="../css/buttons.css">
+</head>
+<body>
+    <div class="container">
+        <section style="padding: 48px 0;">
+            <h1>Modal Component</h1>
+            <p style="font-size: 18px; color: #6B7280; margin-bottom: 24px;">
+                A beautiful, reusable modal component with smooth animations and various interactions.
+            </p>
+
+            <h2 style="margin-top: 48px; margin-bottom: 24px;">Features</h2>
+            <ul style="margin-left: 20px; margin-bottom: 24px;">
+                <li>✅ Smooth fade-in animation</li>
+                <li>✅ Click outside to close</li>
+                <li>✅ Close button in header</li>
+                <li>✅ Responsive design</li>
+                <li>✅ Overlay background</li>
+            </ul>
+
+            <h2 style="margin-top: 48px; margin-bottom: 24px;">Try It</h2>
+            <button class="modal-trigger">
+                Open Modal
+            </button>
+
+            <h2 style="margin-top: 48px; margin-bottom: 24px;">Instructions</h2>
+            <p>
+                1. Click the "Open Modal" button to see the modal in action.<br>
+                2. Click the close button (×) in the top-right corner to close the modal.<br>
+                3. You can also click outside the modal on the dark overlay to close it.<br>
+                4. Click the buttons at the bottom to confirm or cancel the action.
+            </p>
+
+            <div style="margin-top: 48px; text-align: center;">
+                <a href="../index.html" class="btn btn-primary">Back to Home</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== Modal ===== -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal" id="modal">
+        <div class="modal-header">
+            <h3 class="modal-title">Reusable Modal Component</h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <p>
+                This is a reusable modal component built with pure HTML and CSS. 
+                It features smooth animations, easy customization, and a great user experience.
+            </p>
+            <p>
+                You can use this modal in any project by simply copying the HTML, CSS, and JavaScript code. 
+                The component is fully responsive and works on all devices.
+            </p>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn modal-btn-cancel">Cancel</button>
+            <button class="modal-btn modal-btn-confirm">Confirm</button>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>

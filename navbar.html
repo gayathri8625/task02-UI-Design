@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar - UI Components</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/buttons.css">
+</head>
+<body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar">
+        <div class="navbar-content container">
+            <a href="index.html" class="navbar-logo">🎨 UIKit</a>
+            
+            <ul class="navbar-menu">
+                <li class="navbar-item"><a href="#home" class="navbar-link active">Home</a></li>
+                <li class="navbar-item"><a href="#buttons" class="navbar-link">Buttons</a></li>
+                <li class="navbar-item"><a href="#cards" class="navbar-link">Cards</a></li>
+                <li class="navbar-item"><a href="#modal" class="navbar-link">Modal</a></li>
+                <li class="navbar-item"><a href="#about" class="navbar-link">About</a></li>
+                <li class="navbar-item"><a href="#contact" class="navbar-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </div>
+        
+        <div class="navbar-menu-mobile" id="mobileMenu">
+            <a href="#home" class="navbar-link">Home</a>
+            <a href="#buttons" class="navbar-link">Buttons</a>
+            <a href="#cards" class="navbar-link">Cards</a>
+            <a href="#modal" class="navbar-link">Modal</a>
+            <a href="#about" class="navbar-link">About</a>
+            <a href="#contact" class="navbar-link">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section style="padding: 48px 0;">
+            <h1>Navigation Bar Component</h1>
+            <p style="font-size: 18px; color: #6B7280; margin-bottom: 24px;">
+                A responsive sticky navigation bar with a hamburger menu for mobile devices.
+            </p>
+
+            <h2 style="margin-top: 48px; margin-bottom: 24px;">Features</h2>
+            <ul style="margin-left: 20px; margin-bottom: 16px;">
+                <li>✅ Sticky positioning at the top</li>
+                <li>✅ Smooth hover animations</li>
+                <li>✅ Responsive hamburger menu for mobile</li>
+                <li>✅ Active link highlighting</li>
+                <li>✅ Mobile-first design</li>
+            </ul>
+
+            <h2 style="margin-top: 48px; margin-bottom: 24px;">Instructions</h2>
+            <p>
+                1. Resize your browser window to see the responsive behavior.<br>
+                2. On mobile devices, click the hamburger menu icon to toggle the navigation menu.<br>
+                3. The navbar is sticky, so it will stay at the top as you scroll.
+            </p>
+
+            <div style="margin-top: 48px; text-align: center;">
+                <a href="../index.html" class="btn btn-primary">Back to Home</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
